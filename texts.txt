@@ -1,0 +1,138 @@
+- id: '6:103' | text: '1'
+- id: '6:104' | text: '0'
+- id: '6:105' | text: '0'
+- id: '6:106' | text: '%'
+- id: '6:107' | text: "\_"
+- id: '6:108' | text: S
+- id: '6:109' | text: k
+- id: '6:110' | text: i
+- id: '6:111' | text: l
+- id: '6:112' | text: l
+- id: '6:113' | text: e
+- id: '6:114' | text: d
+- id: '6:115' | text: "\_"
+- id: '6:116' | text: i
+- id: '6:117' | text: 'n'
+- id: '6:118' | text: "\_"
+- id: '6:119' | text: D
+- id: '6:120' | text: e
+- id: '6:121' | text: s
+- id: '6:122' | text: i
+- id: '6:123' | text: g
+- id: '6:124' | text: 'n'
+- id: '6:145' | text: |-
+- id: '6:146' | text: >-
+- id: '6:149' | text: Discuss for Projects
+- id: '6:152' | text: View Portfolios
+- id: '6:156' | text: SPECIALITY
+- id: '6:157' | text: My specialities
+- id: '6:158' | text: >-
+- id: '6:164' | text: Email marketing
+- id: '6:168' | text: >-
+- id: '6:188' | text: Market analysis
+- id: '6:192' | text: >-
+- id: '6:212' | text: Keyword research
+- id: '6:216' | text: >-
+- id: '6:234' | text: ABOUT ME
+- id: '6:235' | text: My work process
+- id: '6:236' | text: >-
+- id: '6:255' | text: Empathize
+- id: '6:256' | text: Ideate
+- id: '6:257' | text: Define
+- id: '6:258' | text: |-
+- id: '6:259' | text: |-
+- id: '6:260' | text: Prototype
+- id: '6:263' | text: SERVICES
+- id: '6:264' | text: My other services
+- id: '6:265' | text: >-
+- id: '6:270' | text: Digital branding
+- id: '6:274' | text: >-
+- id: '6:276' | text: Discuss for Projects
+- id: '6:300' | text: Creative solutions
+- id: '6:304' | text: >-
+- id: '6:306' | text: Discuss for Projects
+- id: '6:330' | text: Marketing solutions
+- id: '6:334' | text: >-
+- id: '6:336' | text: Discuss for Projects
+- id: '6:361' | text: Business analytics
+- id: '6:365' | text: >-
+- id: '6:367' | text: Discuss for Projects
+- id: '6:391' | text: UI & UX Design
+- id: '6:395' | text: >-
+- id: '6:397' | text: Discuss for Projects
+- id: '6:421' | text: Photography
+- id: '6:425' | text: >-
+- id: '6:427' | text: Discuss for Projects
+- id: '6:451' | text: PORTFOLIOS
+- id: '6:452' | text: My completed projects
+- id: '6:453' | text: >-
+- id: '6:471' | text: View all Projects
+- id: '6:477' | text: '1'
+- id: '6:478' | text: '0'
+- id: '6:479' | text: '0'
+- id: '6:480' | text: '%'
+- id: '6:481' | text: "\_"
+- id: '6:482' | text: S
+- id: '6:483' | text: k
+- id: '6:484' | text: i
+- id: '6:485' | text: l
+- id: '6:486' | text: l
+- id: '6:487' | text: e
+- id: '6:488' | text: d
+- id: '6:489' | text: "\_"
+- id: '6:490' | text: i
+- id: '6:491' | text: 'n'
+- id: '6:492' | text: "\_"
+- id: '6:493' | text: D
+- id: '6:494' | text: e
+- id: '6:495' | text: s
+- id: '6:496' | text: i
+- id: '6:497' | text: g
+- id: '6:498' | text: 'n'
+- id: '6:518' | text: “Service is good and I recommend”
+- id: '6:519' | text: >-
+- id: '6:523' | text: TEAMS
+- id: '6:524' | text: My team members
+- id: '6:525' | text: >-
+- id: '6:532' | text: UI & UX Design
+- id: '6:533' | text: >-
+- id: '6:539' | text: UI & UX Design
+- id: '6:540' | text: >-
+- id: '6:546' | text: UI & UX Design
+- id: '6:547' | text: >-
+- id: '6:553' | text: UI & UX Design
+- id: '6:554' | text: >-
+- id: '6:561' | text: Have any project idea?
+- id: '6:562' | text: >-
+- id: '6:564' | text: Contact Now
+- id: '6:582' | text: +223 456 789
+- id: '6:587' | text: example@gmail.com
+- id: '6:592' | text: 6391 Elgin St. Celina, Delaware
+- id: '6:599' | text: designer
+- id: '6:601' | text: Home
+- id: '6:602' | text: Service
+- id: '6:603' | text: Projects
+- id: '6:604' | text: About
+- id: '6:605' | text: Client
+- id: '6:606' | text: Contact
+- id: '6:608' | text: Discuss for Projects
+- id: '6:616' | text: designer
+- id: '6:617' | text: >-
+- id: '6:628' | text: Quick link
+- id: '6:630' | text: Home
+- id: '6:631' | text: Service
+- id: '6:632' | text: Projects
+- id: '6:633' | text: About
+- id: '6:634' | text: Client
+- id: '6:635' | text: Contact
+- id: '6:637' | text: Important
+- id: '6:639' | text: Career
+- id: '6:640' | text: Terms & Conditions
+- id: '6:641' | text: Privacy Policy
+- id: '6:642' | text: Cookies Policy
+- id: '6:643' | text: Social Work
+- id: '6:645' | text: Contacts
+- id: '6:651' | text: +223 456 789
+- id: '6:656' | text: example@gmail.com
+- id: '6:661' | text: 6391 Elgin St. Celina, Delaware
+- id: '6:663' | text: Copyright 2022 | All Rights Reserved
