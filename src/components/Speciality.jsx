@@ -23,8 +23,8 @@ const Speciality = () => {
         <section id="services" className="py-24 px-8 lg:px-24 bg-surface/30">
             <div className="max-w-7xl mx-auto space-y-16">
                 <div className="text-center space-y-4 max-w-2xl mx-auto">
-                    <h2 className="text-primary font-semibold tracking-widest uppercase text-sm">SPECIALITY</h2>
-                    <h3 className="text-4xl font-bold text-white">My specialities</h3>
+                    <h2 className="text-primary font-semibold tracking-widest uppercase text-sm">EXPERTISE</h2>
+                    <h3 className="text-4xl font-bold text-white">My expertise</h3>
                     <p className="text-muted leading-relaxed mx-auto">
                         Delivering end-to-end full-stack web solutions utilizing MongoDB, Express.js, React, and Node.js to build fast, scalable applications.
                     </p>
